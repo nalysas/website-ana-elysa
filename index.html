@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<!--Ana Elysa 2D 20\08-->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mundo das Princesas Disney</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilo Princesas -->
+  <style>
+        /* Adicionando um fundo colorido ao portfólio */
+        body {
+            background-color: #f475a8;
+            font-family: 'Roboto', sans-serif;
+        }
+        
+        h1, h2 {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Definindo um fundo para o portfólio */
+        .secao-tropicalia {
+            background-color: pink;
+            padding: 50px;
+            border-radius: 10px;
+        }
+
+        .inicio-fundo {
+            background-color: #aa40f0;
+            padding: 50px;
+            border-radius: 10px;
+        }
+
+        /* Estilo para as opções de acessibilidade */
+        .opcoes-acessibilidade {
+            display: none;
+        }
+
+        .apresenta-lista {
+            display: block;
+        }
+
+        /* Aumento de fonte */
+        .aumentar-fonte {
+            font-size: 18px !important;
+        }
+
+        .diminuir-fonte {
+            font-size: 14px !important;
+        }
+
+        /* Alteração de contraste */
+        .alto-contraste {
+            background-color: rgb(247, 112, 197);
+            color: white;
+        }
+
+    </style>
+</head>
+
+<body>
+
+  <!-- Cabeçalho -->
+  <header id="inicio">
+    <nav class="container d-flex justify-content-between align-items-center">
+      <img src="images.jpeg" class="nav-img" alt="Logo Disney Princesas" width="120">
+      <ul class="nav">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#mundo-disney">Princesas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+
+      <!-- Acessibilidade -->
+      <div id="acessibilidade" class="menu-acessibilidade">
+        <button id="botao-acessibilidade" class="btn btn-light fw-bold">Acessibilidade</button>
+        <div id="opcoes-acessibilidade" class="opcoes-acessibilidade">
+          <button id="aumentar-fonte" class="btn btn-outline-dark fw-bold">A +</button>
+          <button id="diminuir-fonte" class="btn btn-outline-dark fw-bold">A -</button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="text-center position-relative">
+      <h1 class="display-4 fw-bold">✨ Bem-vindo ao Reino das Princesas ✨</h1>
+      <a href="#mundo-disney" class="btn btn-lg botao-inicio mt-3"> Conhecer agora!</a>
+    </div>
+  </header>
+
+  <!-- Seção Princesas -->
+  <main class="container">
+    <section id="mundo-disney">
+      <div class="row align-items-center">
+        <div class="col-md-5 text-center">
+          <img src="WhatsApp Image 2025-08-20 at 08.07.08.jpeg" class="img-fluid rounded-pill shadow-lg" alt="Princesas Disney">
+        </div>
+        <div class="col-md-7">
+          <h2 class="fw-bold">Um mundo de sonhos e magia</h2>
+          <p>No reino encantado da Disney, cada princesa traz uma história de coragem, bondade e esperança. Da Bela e a Fera à Cinderela, cada aventura nos lembra que sonhos podem se tornar realidade quando acreditamos neles. 🌸👑</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria">
+      <h2 class="text-center fw-bold mb-4">🌟 Galeria Encantada 🌟</h2>
+      <div class="row g-4">
+        <div class="col-md-3"><img src="WhatsApp Image 2025-08-20 at 08.02.42.jpeg" class="img-fluid rounded-4" alt="Cinderela"></div>
+        <div class="col-md-3"><img src="WhatsApp Image 2025-08-20 at 08.02.42 (1).jpeg" class="img-fluid rounded-4" alt="Ariel"></div>
+        <div class="col-md-3"><img src="WhatsApp Image 2025-08-20 at 08.02.42 (2).jpeg" class="img-fluid rounded-4" alt="Bela"></div>
+        <div class="col-md-3"><img src="png-clipart-tangled-rapunzel-tangled-rapunzel-flynn-rider-pocahontas-youtube-youtube-disney-princess-girl-thumbnail.png" class="img-fluid rounded-4" alt="Rapunzel"></div>
+      </div>
+    </section>
+
+    <!-- Modal da Galeria -->
+    <div class="modal fade" id="galeriaModal" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content bg-dark">
+          <div class="modal-body text-center">
+            <img id="imagem-modal" src="" class="img-fluid rounded">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contato -->
+    <section id="contato">
+      <h2 class="text-center fw-bold mb-4">📩 Fale com o Reino</h2>
+      <div class="container d-flex justify-content-center">
+        <div class="col-md-8 formulario">
+          <form>
+            <div class="mb-3">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo">
+            </div>
+            <div class="mb-3">
+              <label for="email">Email</label>
+              <input type="email" id="email" class="form-control rounded-3 mt-1" placeholder="Digite seu email">
+            </div>
+            <div class="mb-3">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" class="form-control rounded-3 mt-1" rows="4" placeholder="Escreva sua mensagem"></textarea>
+            </div>
+            <button type="submit" class="btn btn-pink w-100 fw-bold rounded-pill" style="background:#ff69b4; color:white;">Enviar mensagem</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>Desenvolvido por Ana Elysa 👑✨ | 2025</p>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+    <script>
+        document.getElementById('botao-acessibilidade').addEventListener('click', function () {
+            var options = document.getElementById('opcoes-acessibilidade');
+            options.classList.toggle('apresenta-lista');
+        });
+
+        // Aumentar fonte
+        document.getElementById('aumentar-fonte').addEventListener('click', function () {
+            document.body.style.fontSize = '18px';
+        });
+
+        // Diminuir fonte
+        document.getElementById('diminuir-fonte').addEventListener('click', function () {
+            document.body.style.fontSize = '14px';
+        });
+
+        // Alternar contraste
+        document.getElementById('alterna-contraste').addEventListener('click', function () {
+            document.body.classList.toggle('alto-contraste');
+        });
+    </script>
+</body>
+
+</html>
+  
